@@ -221,7 +221,7 @@
         "desc": "MERN Stack LMS with Student, Moderator, and Admin dashboards.",
         "overview": "Led the development of a MERN Stack LMS with Student, Moderator, and Admin dashboards. Implemented role-based authentication, batch management, and course management features. Coordinated the development team and contributed to both frontend and backend development.",
         "company": "CallBackCrew",
-        "live": "https://inzaar.vercel.app/",
+        "live": "https://inzaar.network",
         "image": "/images/projects/inzaar/inzaar.png",
         "tech": [
             "React.js",

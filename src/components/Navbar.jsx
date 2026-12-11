@@ -30,8 +30,8 @@ const Navbar = () => {
           <li className="w-[293px] h-[56px] border-[3px] border-[var(--color-primary)] rounded-[15px] flex items-center justify-center text-[26px] font-[600] font-[Poppins] hover:bg-[var(--color-primary)] hover:text-[var(--color-background)] transition-all duration-300 ease-in-out download_button">
             {/* Desktop Download Button with Gradient */}
             <a
-              href="/cv/Muzamil_Hussain.pdf"
-              download="Muzamil Hussain.pdf"
+              href="/cv/Muzamil_Hussain_Full_Stack_AI_Engineer_Resume.pdf"
+              download="Muzamil_Hussain_Full_Stack_AI_Engineer_Resume.pdf"
               className=""
             >
               Download Resume
@@ -85,8 +85,8 @@ const Navbar = () => {
           <li className="w-full flex mx-auto opacity-0 menu-item-animate" style={{ animationDelay: '700ms' }}>
             {/* Mobile Download Button with Gradient */}
             <a
-              href="/cv/Muzamil_Hussain.pdf"
-              download="Muzamil Hussain.pdf"
+              href="/cv/Muzamil_Hussain_Full_Stack_AI_Engineer_Resume.pdf"
+              download="Muzamil_Hussain_Full_Stack_AI_Engineer_Resume.pdf"
               onClick={() => setIsOpen(false)}
               className="group w-full h-[56px] border-[3px] border-[var(--color-primary)] rounded-[15px] flex items-center justify-center text-[18px] font-[600] font-[Poppins] hover:bg-[var(--color-primary)] transition-all duration-300 ease-in-out"
             >
